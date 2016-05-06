@@ -1,0 +1,1 @@
+List of components used and detailed description of the chips used.
