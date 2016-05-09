@@ -1,6 +1,7 @@
-Welcome to the Group-Final-Project wiki!
+Welcome to the Final-Group-Project wiki!
 
-ECE 387 Final Group Project - GoSafely-Assistive Navigation Device for the Vision Impaired
+ECE 387 Final Group Project     
+**GoSafely - Assistive Navigation Device for the Vision Impaired**
 
 Group members:     
 [Austin Jenkins](https://github.com/rasikarane/Group-Final-Project/wiki/7.-Austin)    
